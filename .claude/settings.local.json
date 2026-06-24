@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(set ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/)",
+      "Bash(npm config:*)",
+      "Bash(set)",
+      "Bash(echo \"HTTP_PROXY=$HTTP_PROXY\")",
+      "Bash(echo \"HTTPS_PROXY=$HTTPS_PROXY\")",
+      "Bash(echo \"http_proxy=$http_proxy\")",
+      "Bash(echo \"https_proxy=$https_proxy\")",
+      "Bash(echo \"ALL_PROXY=$ALL_PROXY\")",
+      "Bash(cd:*)",
+      "Bash(set ELECTRON_CUSTOM_DIR=v33.2.1)",
+      "Bash(npx electron:*)",
+      "Bash(ELECTRON_MIRROR=\"https://npmmirror.com/mirrors/electron/\" node node_modules/electron/install.js)",
+      "Read(//c/Users/Administrator/**)",
+      "Bash(node -e \"const g = require\\(''@electron/get''\\); g.download\\(''33.2.1'', { mirrorOptions: { mirror: ''https://npmmirror.com/mirrors/electron/'' } }\\).then\\(p => console.log\\(p\\)\\).catch\\(e => console.error\\(e\\)\\)\")",
+      "Bash(node -e \":*)",
+      "Bash(powershell -Command \"Expand-Archive -Path 'C:/Users/Administrator/AppData/Local/electron/Cache/20203717742a2592731bac26ea091d27be3db76d55c105eb3ffa4a70d3caad31/electron-v33.2.1-win32-x64.zip' -DestinationPath 'D:/开发工作/015 招聘/resume-matcher/node_modules/electron/dist' -Force\" 2>&1)",
+      "Bash(\"D:/开发工作/015 招聘/resume-matcher/node_modules/electron/path.txt\")",
+      "Bash(printf \"electron.exe\")",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite:*)",
+      "Bash(taskkill /F /IM electron.exe)",
+      "Bash(npm run:*)",
+      "Bash(npx electron-builder:*)",
+      "Read(//d/开发工作/015 招聘/resume-matcher/$LOCALAPPDATA/electron/**)",
+      "Read(//d/开发工作/015 招聘/resume-matcher/$USERPROFILE/**)",
+      "Bash(ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ npx electron-builder --win)",
+      "Bash(taskkill /F /IM \"人岗匹配系统.exe\")",
+      "Bash(ls:*)",
+      "Bash(npm list:*)",
+      "Bash(vercel --version)",
+      "Bash(vercel whoami:*)",
+      "Bash(curl -s --max-time 8 https://api.cloudflare.com)",
+      "Bash(vercel deploy:*)",
+      "Bash(export HTTP_PROXY=http://127.0.0.1:7897 HTTPS_PROXY=http://127.0.0.1:7897)",
+      "Bash(curl:*)",
+      "Bash(git config:*)"
+    ]
+  }
+}
